@@ -1,16 +1,42 @@
-Building local-first, zero-telemetry developer tools for LLM agents, MCP, and local inference pipelines.
+# Local-First AI Agent & LLM Engineering Stack
 
-### Active Projects
+Built and maintained by **[gorbenborgen-maker](https://github.com/gorbenborgen-maker)** · All tools are **Apache-2.0**, offline-first, and zero-telemetry.
 
-| Project | Version | Description |
-| --- | --- | --- |
-| **[CallBrace](https://github.com/gorbenborgen-maker/callbrace)** | `v2.4.8` | Local-first tool-calling reliability proxy for Ollama, llama.cpp, vLLM, and MCP. Repairs malformed JSON/tool arguments, enforces JSON Schema contracts, and adds deterministic policy gates with zero cloud dependency. (`Apache-2.0`, [PyPI](https://pypi.org/project/callbrace/)) |
-| **[converse-local](https://github.com/gorbenborgen-maker/converse-local)** | `v0.3.5` | Local AWS Bedrock Converse API emulator for Ollama (`Converse`, `ConverseStream`, `ApplyGuardrail`, `CountTokens`) with OpenAI bridge, VCR cassettes, and mid-stream fault injection. (`Apache-2.0`, PyPI + GHCR) |
-| **[prefixprobe](https://github.com/gorbenborgen-maker/prefixprobe)** | `v0.2.1` | 8-provider KV/prompt-cache drift auditor for detecting cache invalidation, prefix divergence, and unexpected token billing across LLM providers. (PyPI + GHCR) |
-| **[SECTOR ZERO](https://github.com/gorbenborgen-maker/sector-zero)** | — | Local 2.5D multi-agent survival simulation running autonomous Ollama agents over SQLite WAL, testing motivated rumor drift and information fidelity under resource scarcity. (`MIT`) |
+```mermaid
+flowchart LR
+  App["Agent / boto3 Client"] --> PP["prefixprobe :8790<br/>Prompt & KV-Cache Audit"]
+  PP --> CL["converse-local :8787<br/>Bedrock Converse + VCR + Guardrails"]
+  CL --> CB["CallBrace :8000<br/>Tool-Call Repair & Policy Firewall"]
+  CB --> OL["Ollama / llama.cpp / vLLM :11434"]
+  OL -. "VRAM / KV-Cache / Logs" .-> HUD["ctxhud<br/>Live Terminal HUD & Flamegraph"]
+```
 
-### Focus Areas
+## Released Projects (PyPI + GHCR)
 
-- Local-first LLM tooling & testing infrastructure (prompt caching, tool calling, Bedrock & OpenAI wire protocols)
-- Local-to-cloud LLM agent reliability (structured output, deterministic CI, fault injection)
-- Zero-bloat CLI and proxy tooling (Python, SQLite, zero telemetry)
+| Project | Role | Latest | Install |
+| :--- | :--- | :---: | :--- |
+| **[CallBrace](https://github.com/gorbenborgen-maker/callbrace)** | OpenAI/Anthropic/Responses repair proxy, MCP schema diet, loop guard & policy firewall | `v2.4.8` | `pip install callbrace` |
+| **[converse-local](https://github.com/gorbenborgen-maker/converse-local)** | Local AWS Bedrock Converse / ConverseStream emulator, guardrails & VCR cassettes | `v0.3.5` | `pip install converse-local` |
+| **[prefixprobe](https://github.com/gorbenborgen-maker/prefixprobe)** | Runtime & CI prompt/KV-cache drift auditor (`SARIF`, `JUnit`, `Markdown`, JSONL & VCR) | `v0.2.2` | `pip install prefixprobe` |
+| **[ctxhud](https://github.com/gorbenborgen-maker/ctxhud)** | Live terminal HUD for Claude Code, Codex, Gemini CLI, OpenCode, Cursor & local LLMs | `v0.1.1` | `pip install ctxhud` |
+
+## Run the Full Stack Together
+
+All four packages share one clean Python 3.10–3.13 environment with zero dependency conflicts:
+
+```bash
+pip install callbrace converse-local prefixprobe ctxhud
+```
+
+Standard non-conflicting local ports:
+
+- `11434` — Ollama (`llama3.2:3b`, `qwen3:8b`, `deepseek-r1:8b`, etc.)
+- `8000` — `callbrace serve --upstream http://127.0.0.1:11434 --port 8000`
+- `8787` — `converse-local serve --upstream http://127.0.0.1:8000/v1 --port 8787 --cassette-dir cassettes --cassette-mode record`
+- `8790` — `prefixprobe proxy --upstream http://127.0.0.1:8787 --port 8790 --provider bedrock --trace trace.jsonl`
+- Live HUD — `ctxhud` (monitors active coding-agent sessions + loopback Ollama VRAM/KV-cache)
+
+## Roadmap
+
+- **`evalstat`** *(in progress)* — statistical CI gate for LLM & agent regressions (Wilson CI, McNemar exact test, paired bootstrap, SPRT) over JSONL & `converse-local` cassettes.
+- **`mcpsbx`** *(planned)* — lightweight filesystem/network/env sandbox runner for local MCP servers.
