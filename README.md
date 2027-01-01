@@ -5,8 +5,8 @@ Built and maintained by **[gorbenborgen-maker](https://github.com/gorbenborgen-m
 ```mermaid
 flowchart LR
   App["Agent / boto3 Client"] --> PP["prefixprobe :8790<br/>Prompt & KV-Cache Audit"]
-  PP --> CL["converse-local :8787<br/>Bedrock Converse + VCR + Guardrails"]
-  CL --> CB["CallBrace :8000<br/>Tool-Call Repair & Policy Firewall"]
+  PP --> CL["converse-local :8788<br/>Bedrock Converse + VCR + Guardrails"]
+  CL --> CB["CallBrace :8787<br/>Tool-Call Repair & Policy Firewall"]
   CB --> OL["Ollama / llama.cpp / vLLM :11434"]
   OL -. "VRAM / KV-Cache / Logs" .-> HUD["ctxhud<br/>Live Terminal HUD & Flamegraph"]
 ```
@@ -31,9 +31,9 @@ pip install callbrace converse-local prefixprobe ctxhud
 Standard non-conflicting local ports:
 
 - `11434` — Ollama (`llama3.2:3b`, `qwen3:8b`, `deepseek-r1:8b`, etc.)
-- `8000` — `callbrace serve --upstream http://127.0.0.1:11434 --port 8000`
-- `8787` — `converse-local serve --upstream http://127.0.0.1:8000/v1 --port 8787 --cassette-dir cassettes --cassette-mode record`
-- `8790` — `prefixprobe proxy --upstream http://127.0.0.1:8787 --port 8790 --provider bedrock --trace trace.jsonl`
+- `8787` — `callbrace serve --upstream http://127.0.0.1:11434 --port 8787`
+- `8788` — `converse-local serve --upstream http://127.0.0.1:8787/v1 --port 8788 --cassette-dir cassettes --cassette-mode record`
+- `8790` — `prefixprobe proxy --upstream http://127.0.0.1:8788 --port 8790 --provider bedrock --trace trace.jsonl`
 - Live HUD — `ctxhud` (monitors active coding-agent sessions + loopback Ollama VRAM/KV-cache)
 
 ## Roadmap
