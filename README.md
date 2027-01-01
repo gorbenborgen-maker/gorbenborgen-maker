@@ -3,12 +3,12 @@
 Built and maintained by **[gorbenborgen-maker](https://github.com/gorbenborgen-maker)** · All tools are **Apache-2.0**, offline-first, and zero-telemetry.
 
 ```mermaid
-flowchart LR
-  App["Agent / boto3 Client"] --> PP["prefixprobe :8790<br/>Prompt & KV-Cache Audit"]
-  PP --> CL["converse-local :8788<br/>Bedrock Converse + VCR + Guardrails"]
-  CL --> CB["CallBrace :8787<br/>Tool-Call Repair & Policy Firewall"]
-  CB --> OL["Ollama / llama.cpp / vLLM :11434"]
-  OL -. "VRAM / KV-Cache / Logs" .-> HUD["ctxhud<br/>Live Terminal HUD & Flamegraph"]
+flowchart TD
+  App["Agent / boto3 Client"] --> PP["prefixprobe :8790 — Prompt & KV-Cache Audit"]
+  PP --> CL["converse-local :8788 — Bedrock Converse + VCR + Guardrails"]
+  CL --> CB["CallBrace :8787 — Tool-Call Repair & Policy Firewall"]
+  CB --> OL["Ollama :11434 / llama.cpp :8080 / vLLM :8000"]
+  OL -. "VRAM / KV-Cache / Logs" .-> HUD["ctxhud — Live Terminal HUD & Flamegraph"]
 ```
 
 ## Released Projects (PyPI + GHCR)
@@ -16,7 +16,7 @@ flowchart LR
 | Project | Role | Latest | Install |
 | :--- | :--- | :---: | :--- |
 | **[CallBrace](https://github.com/gorbenborgen-maker/callbrace)** | OpenAI/Anthropic/Responses repair proxy, MCP schema diet, loop guard & policy firewall | `v2.4.8` | `pip install callbrace` |
-| **[converse-local](https://github.com/gorbenborgen-maker/converse-local)** | Local AWS Bedrock Converse / ConverseStream emulator, guardrails & VCR cassettes | `v0.3.5` | `pip install converse-local` |
+| **[converse-local](https://github.com/gorbenborgen-maker/converse-local)** | Local AWS Bedrock Converse / ConverseStream emulator, guardrails & VCR cassettes | `v0.3.6` | `pip install converse-local` |
 | **[prefixprobe](https://github.com/gorbenborgen-maker/prefixprobe)** | Runtime & CI prompt/KV-cache drift auditor (`SARIF`, `JUnit`, `Markdown`, JSONL & VCR) | `v0.2.2` | `pip install prefixprobe` |
 | **[ctxhud](https://github.com/gorbenborgen-maker/ctxhud)** | Live terminal HUD for Claude Code, Codex, Gemini CLI, OpenCode, Cursor & local LLMs | `v0.1.1` | `pip install ctxhud` |
 
