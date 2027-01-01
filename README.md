@@ -2,14 +2,7 @@
 
 Built and maintained by **[gorbenborgen-maker](https://github.com/gorbenborgen-maker)** · All tools are **Apache-2.0**, offline-first, and zero-telemetry.
 
-```mermaid
-flowchart TD
-  App["Agent / boto3 Client"] --> PP["prefixprobe :8790 — Prompt & KV-Cache Audit"]
-  PP --> CL["converse-local :8788 — Bedrock Converse + VCR + Guardrails"]
-  CL --> CB["CallBrace :8787 — Tool-Call Repair & Policy Firewall"]
-  CB --> OL["Ollama :11434 / llama.cpp :8080 / vLLM :8000"]
-  OL -. "VRAM / KV-Cache / Logs" .-> HUD["ctxhud — Live Terminal HUD & Flamegraph"]
-```
+![Local-First AI Agent Stack](./stack-architecture.svg)
 
 ## Released Projects (PyPI + GHCR)
 
