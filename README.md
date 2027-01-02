@@ -27,6 +27,16 @@ Each tool works standalone in under 30 seconds — and snaps cleanly into the re
 | **Quantization Gate** | **[quantbrace](https://github.com/gorbenborgen-maker/quantbrace)** | Zero-dependency GGUF inspector & quantization-drift regression gate (JSON/tool-call drift, KL/logprobs, 6 report formats) | `v1.0.0` | CLI / CI | `pip install quantbrace` |
 | **Eval CI Gate** | **[sigdiff](https://github.com/gorbenborgen-maker/sigdiff)** | Zero-dependency statistical CI regression gate (Wilson CI, McNemar, paired bootstrap, SPRT) over JSONL & VCR cassettes | `v1.0.0` | CLI / CI | `pip install sigdiff` |
 
+### One-Command Runtime Stack (Docker Compose)
+
+Spin up the full local proxy chain (`prefixbrace :8790` → `callbrace :8787` → host Ollama `:11434`, plus AWS Bedrock `converse-local :8788`) using [`docker-compose.yml`](./docker-compose.yml):
+
+```bash
+docker compose up -d
+# Optional terminal HUD demo:
+docker compose --profile hud run --rm ctxhud --demo
+```
+
 ## Install & Run the Entire Stack Together
 
 All 7 packages install cleanly into one virtual environment (`pip check` verified clean on Python 3.10–3.13, Linux & Windows):
