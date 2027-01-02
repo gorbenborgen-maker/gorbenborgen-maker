@@ -20,10 +20,10 @@ Each tool works standalone in under 30 seconds — and snaps cleanly into the re
 | Layer | Project | What It Solves | Latest | Default Port / Mode | Install |
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | **Runtime Proxy** | **[CallBrace](https://github.com/gorbenborgen-maker/callbrace)** | OpenAI/Anthropic/Responses tool-call repair proxy, MCP schema diet, loop guard & policy firewall | `v2.4.8` | `:8787` | `pip install callbrace` |
-| **Runtime Proxy** | **[converse-local](https://github.com/gorbenborgen-maker/converse-local)** | Local AWS Bedrock Converse / ConverseStream emulator, guardrails & deterministic VCR cassettes | `v0.3.6` | `:8788` | `pip install converse-local` |
+| **Runtime Proxy** | **[converse-local](https://github.com/gorbenborgen-maker/converse-local)** | Local AWS Bedrock Converse / ConverseStream emulator, guardrails & deterministic VCR cassettes | `v0.3.7` | `:8788` | `pip install converse-local` |
 | **Cache & CI Audit** | **[prefixbrace](https://github.com/gorbenborgen-maker/prefixbrace)** | Runtime & CI prompt/KV-cache drift auditor (`PP001`–`PP012`, `SARIF`, `JUnit`, JSONL & VCR) | `v0.3.0` | `:8790` / CLI | `pip install prefixbrace` |
 | **Observability** | **[ctxhud](https://github.com/gorbenborgen-maker/ctxhud)** | Live terminal HUD, cache doctor, MCP bloat auditor & HTML/SVG flamegraph for coding agents & local LLMs | `v0.1.1` | TUI / CLI | `pip install ctxhud` |
-| **MCP Security** | **[mcpbrace](https://github.com/gorbenborgen-maker/mcpbrace)** | Zero-dependency sandbox, schema lockfile & least-privilege policy firewall for local MCP servers | `v1.0.0` | stdio / CLI | `pip install mcpbrace` |
+| **MCP Security** | **[mcpbrace](https://github.com/gorbenborgen-maker/mcpbrace)** | Zero-dependency sandbox, schema lockfile & least-privilege policy firewall for local MCP servers | `v1.0.2` | stdio / CLI | `pip install mcpbrace` |
 | **Quantization Gate** | **[quantbrace](https://github.com/gorbenborgen-maker/quantbrace)** | Zero-dependency GGUF inspector & quantization-drift regression gate (JSON/tool-call drift, KL/logprobs, 6 report formats) | `v1.0.0` | CLI / CI | `pip install quantbrace` |
 | **Eval CI Gate** | **[sigdiff](https://github.com/gorbenborgen-maker/sigdiff)** | Zero-dependency statistical CI regression gate (Wilson CI, McNemar, paired bootstrap, SPRT) over JSONL & VCR cassettes | `v1.0.0` | CLI / CI | `pip install sigdiff` |
 
