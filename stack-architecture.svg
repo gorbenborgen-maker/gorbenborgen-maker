@@ -1,67 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 210" width="1140" height="210" role="img" aria-label="Local-First AI Agent and LLM Engineering Stack Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 356" width="1140" height="356" role="img" aria-label="Local-First AI Agent Stack Architecture — 7 Composable Tools by gorbenborgen-maker">
   <defs>
     <marker id="arrow-solid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
     </marker>
-    <marker id="arrow-dashed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#d29922"/>
     </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f85149"/>
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#39c5cf"/>
+    </marker>
+    <marker id="arrow-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3fb950"/>
+    </marker>
   </defs>
-  <rect x="1" y="1" width="1138" height="208" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
-  <text x="24" y="28" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">LOCAL-FIRST AI AGENT STACK · HORIZONTAL REQUEST &amp; TELEMETRY FLOW</text>
-  <g transform="translate(24, 52)">
-    <rect width="140" height="112" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="1138" height="354" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Top header -->
+  <text x="24" y="28" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">LOCAL-FIRST AI AGENT STACK · 7 COMPOSABLE TOOLS · RUNTIME CHAIN, SANDBOX &amp; CI/CD GATES</text>
+
+  <!-- ================= TIER 1: RUNTIME REQUEST CHAIN & TELEMETRY ================= -->
+  <!-- Box 1: Agent / boto3 -->
+  <g transform="translate(24, 46)">
+    <rect width="138" height="106" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
     <rect x="12" y="12" width="66" height="20" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
     <text x="45" y="26" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">CLIENT</text>
-    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Agent / boto3</text>
-    <text x="14" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">SDK, Strands,</text>
-    <text x="14" y="95" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">or CI Runner</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Agent / boto3</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">SDK, IDE, MCP,</text>
+    <text x="14" y="91" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">or CI Runner</text>
   </g>
-  <line x1="164" y1="108" x2="196" y2="108" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
-  <g transform="translate(202, 52)">
-    <rect width="156" height="112" rx="10" fill="#161b22" stroke="#8957e5" stroke-width="1.5"/>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="162" y1="99" x2="194" y2="99" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
+
+  <!-- Box 2: prefixbrace -->
+  <g transform="translate(200, 46)">
+    <rect width="156" height="106" rx="10" fill="#161b22" stroke="#8957e5" stroke-width="1.5"/>
     <rect x="12" y="12" width="52" height="20" rx="6" fill="#271c3e" stroke="#8957e5" stroke-width="1"/>
     <text x="38" y="26" text-anchor="middle" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">:8790</text>
-    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">prefixprobe</text>
-    <text x="14" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Prompt &amp; KV-Cache</text>
-    <text x="14" y="95" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Drift Audit (SARIF)</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">prefixbrace</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Prompt &amp; KV-Cache</text>
+    <text x="14" y="91" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Drift Audit (SARIF)</text>
   </g>
-  <line x1="358" y1="108" x2="390" y2="108" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
-  <g transform="translate(396, 52)">
-    <rect width="164" height="112" rx="10" fill="#161b22" stroke="#1f6feb" stroke-width="1.5"/>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="356" y1="99" x2="388" y2="99" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
+
+  <!-- Box 3: converse-local -->
+  <g transform="translate(394, 46)">
+    <rect width="166" height="106" rx="10" fill="#161b22" stroke="#1f6feb" stroke-width="1.5"/>
     <rect x="12" y="12" width="52" height="20" rx="6" fill="#12263f" stroke="#1f6feb" stroke-width="1"/>
     <text x="38" y="26" text-anchor="middle" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">:8788</text>
-    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">converse-local</text>
-    <text x="14" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Bedrock Converse,</text>
-    <text x="14" y="95" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">VCR &amp; Guardrails</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">converse-local</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Bedrock Converse,</text>
+    <text x="14" y="91" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">VCR &amp; Guardrails</text>
   </g>
-  <line x1="560" y1="108" x2="592" y2="108" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
-  <g transform="translate(598, 52)">
-    <rect width="156" height="112" rx="10" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="560" y1="99" x2="592" y2="99" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
+
+  <!-- Box 4: CallBrace -->
+  <g transform="translate(598, 46)">
+    <rect width="156" height="106" rx="10" fill="#161b22" stroke="#2ea043" stroke-width="1.5"/>
     <rect x="12" y="12" width="52" height="20" rx="6" fill="#112b1b" stroke="#2ea043" stroke-width="1"/>
     <text x="38" y="26" text-anchor="middle" fill="#56d364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">:8787</text>
-    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">CallBrace</text>
-    <text x="14" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Tool-Call Repair &amp;</text>
-    <text x="14" y="95" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Policy Firewall</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">CallBrace</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Tool-Call Repair &amp;</text>
+    <text x="14" y="91" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Policy Firewall</text>
   </g>
-  <line x1="754" y1="108" x2="786" y2="108" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
-  <g transform="translate(792, 52)">
-    <rect width="154" height="112" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="754" y1="99" x2="786" y2="99" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arrow-solid)"/>
+
+  <!-- Box 5: Local LLM -->
+  <g transform="translate(792, 46)">
+    <rect width="154" height="106" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
     <rect x="12" y="12" width="130" height="20" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
     <text x="77" y="26" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600">:11434 · :8080 · :8000</text>
-    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Local LLM</text>
-    <text x="14" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Ollama, llama.cpp,</text>
-    <text x="14" y="95" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">or vLLM</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Local LLM</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Ollama, llama.cpp,</text>
+    <text x="14" y="91" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">or vLLM</text>
   </g>
-  <line x1="946" y1="108" x2="984" y2="108" stroke="#d29922" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow-dashed)"/>
-  <text x="965" y="98" text-anchor="middle" fill="#d29922" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">VRAM</text>
-  <g transform="translate(990, 52)">
-    <rect width="126" height="112" rx="10" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+
+  <!-- Dashed telemetry arrow 5 -> 6 -->
+  <line x1="946" y1="99" x2="984" y2="99" stroke="#d29922" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+  <text x="965" y="89" text-anchor="middle" fill="#d29922" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">VRAM</text>
+
+  <!-- Box 6: ctxhud -->
+  <g transform="translate(990, 46)">
+    <rect width="126" height="106" rx="10" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
     <rect x="12" y="12" width="62" height="20" rx="6" fill="#2e2410" stroke="#d29922" stroke-width="1"/>
     <text x="43" y="26" text-anchor="middle" fill="#e3b341" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">TUI HUD</text>
-    <text x="14" y="58" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">ctxhud</text>
-    <text x="14" y="78" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Live Context &amp;</text>
-    <text x="14" y="95" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Flamegraph</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">ctxhud</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Live Context &amp;</text>
+    <text x="14" y="91" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Flamegraph</text>
   </g>
-  <text x="24" y="191" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Apache-2.0 · Zero Telemetry · Non-conflicting default ports (8787 / 8788 / 8790) · Built by gorbenborgen-maker</text>
+
+  <!-- ================= CONNECTORS TIER 1 -> TIER 2 ================= -->
+  <!-- Client -> mcpbrace -->
+  <line x1="93" y1="152" x2="93" y2="196" stroke="#f85149" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-red)"/>
+  <text x="103" y="179" fill="#f85149" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">MCP stdio / tools</text>
+
+  <!-- converse-local -> sigdiff -->
+  <line x1="477" y1="152" x2="477" y2="196" stroke="#3fb950" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-mint)"/>
+  <text x="487" y="179" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">VCR cassettes &amp; JSONL</text>
+
+  <!-- Local LLM -> quantbrace -->
+  <line x1="869" y1="152" x2="869" y2="196" stroke="#39c5cf" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-cyan)"/>
+  <text x="879" y="179" fill="#39c5cf" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600">GGUF &amp; Q4 vs Q8/FP16</text>
+
+  <!-- ================= TIER 2: SANDBOX & CI/CD QUALITY GATES ================= -->
+  <!-- Box 7: mcpbrace -->
+  <g transform="translate(24, 202)">
+    <rect width="346" height="106" rx="10" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+    <rect x="14" y="12" width="102" height="20" rx="6" fill="#361418" stroke="#f85149" stroke-width="1"/>
+    <text x="65" y="26" text-anchor="middle" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">MCP SANDBOX</text>
+    <text x="128" y="26" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">v1.0.0 · zero-dep</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">mcpbrace</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Firewall &amp; OS sandbox for local MCP servers</text>
+    <text x="14" y="92" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Allowlists · env scrub · lockfile · audit.jsonl</text>
+  </g>
+
+  <!-- Box 8: sigdiff -->
+  <g transform="translate(394, 202)">
+    <rect width="346" height="106" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+    <rect x="14" y="12" width="94" height="20" rx="6" fill="#122b1a" stroke="#3fb950" stroke-width="1"/>
+    <text x="61" y="26" text-anchor="middle" fill="#56d364" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">STAT CI GATE</text>
+    <text x="120" y="26" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">v1.0.0 · zero-dep</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">sigdiff</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Statistical LLM &amp; agent CI regression gate</text>
+    <text x="14" y="92" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Wilson CI · McNemar · Bootstrap · SPRT · SARIF</text>
+  </g>
+
+  <!-- Box 9: quantbrace -->
+  <g transform="translate(764, 202)">
+    <rect width="352" height="106" rx="10" fill="#161b22" stroke="#39c5cf" stroke-width="1.5"/>
+    <rect x="14" y="12" width="96" height="20" rx="6" fill="#0f2b31" stroke="#39c5cf" stroke-width="1"/>
+    <text x="62" y="26" text-anchor="middle" fill="#56d4dd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700">QUANT GATE</text>
+    <text x="122" y="26" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">v1.0.0 · zero-dep</text>
+    <text x="14" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">quantbrace</text>
+    <text x="14" y="75" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">GGUF inspector &amp; quantization-drift CI gate</text>
+    <text x="14" y="92" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">JSON/tool drift · KL/logprobs · HTML / SARIF</text>
+  </g>
+
+  <!-- Bottom footer caption -->
+  <text x="24" y="336" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">pip install callbrace converse-local prefixbrace ctxhud sigdiff mcpbrace quantbrace  ·  Apache-2.0  ·  Zero conflicts  ·  Built by gorbenborgen-maker</text>
 </svg>
